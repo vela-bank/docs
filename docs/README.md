@@ -32,9 +32,12 @@ de la plataforma local) y se resuelven cuando el primer servicio se despliegue e
 
 ### Contratos
 
-- [OpenAPI — Core Banking v0](contracts/openapi/core-banking-v0.yaml)
-- [OpenAPI — Transfers v0](contracts/openapi/transfers-v0.yaml)
+- [OpenAPI — Core Banking v0](https://github.com/vela-bank/contracts/blob/main/openapi/core-banking-v0.yaml)
+- [OpenAPI — Transfers v0](https://github.com/vela-bank/contracts/blob/main/openapi/transfers-v0.yaml)
 - [Eventos v0](contracts/events-v0.md)
+
+Las APIs síncronas viven en el repositorio `contracts`; los eventos v0 siguen en `docs` hasta su
+migración.
 
 ### Decisiones de arquitectura (ADR)
 
