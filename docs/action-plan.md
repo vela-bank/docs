@@ -21,7 +21,7 @@ organización multi-repositorio.
 | 0.3 | Roadmap y plan | `docs/roadmap.md`, este archivo | Hecho |
 | 0.4 | Arquitectura y repos | `docs/architecture/` | Hecho |
 | 0.5 | Ledger | `docs/domain/ledger.md` | Hecho |
-| 0.6 | Contratos v0 | `docs/contracts/` | Hecho |
+| 0.6 | Contratos v0 | `contracts/openapi/` y `docs/contracts/events-v0.md` | Hecho |
 | 0.7 | ADRs | `docs/adr/` | Hecho |
 | 0.8 | Operación | `docs/operations/` | Hecho |
 | 0.9 | Gobierno de org | `docs/governance/` | Hecho |

@@ -34,7 +34,8 @@ La fuente de verdad está en [`docs/`](docs/README.md). Puntos de entrada:
 | [Límites de servicios](docs/architecture/service-boundaries.md) | Responsabilidades y datos. |
 | [Flujo de transferencia](docs/architecture/transfer-flow.md) | Secuencia, idempotencia y fallos. |
 | [Ledger](docs/domain/ledger.md) | Modelo contable de doble entrada. |
-| [Contratos](docs/contracts/) | OpenAPI y eventos v0. |
+| [Contratos](https://github.com/vela-bank/contracts) | OpenAPI v0; fuente de verdad en el repo `contracts`. |
+| [Eventos v0](docs/contracts/events-v0.md) | Catálogo y sobres de eventos mientras se migran a `contracts`. |
 | [ADRs](docs/adr/) | Decisiones de arquitectura. |
 | [Operación](docs/operations/) | Desarrollo local, CI/CD, seguridad, observabilidad y testing. |
 | [Gobierno](docs/governance/) | Organización y trabajo multi-repo. |
