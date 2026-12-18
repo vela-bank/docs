@@ -3,7 +3,7 @@
 - **Estado:** Aceptado
 - **Fecha:** 2026-11-09
 - **Decisores:** Geronimo Acevedo
-- **Relacionados:** [Contratos OpenAPI](../contracts/openapi/), [Eventos v0](../contracts/events-v0.md), [Trabajo multi-repo](../governance/multi-repo-workflow.md)
+- **Relacionados:** [Contratos OpenAPI](https://github.com/vela-bank/contracts/tree/main/openapi), [Eventos v0](../contracts/events-v0.md), [Trabajo multi-repo](../governance/multi-repo-workflow.md)
 
 ## Contexto
 
@@ -61,3 +61,7 @@ antes del despliegue.
 
 El broker de Pact puede correr en `platform` o usarse un servicio gestionado. La decisión queda
 para la fase de implementación.
+
+Las especificaciones OpenAPI v0 se migraron al repositorio
+[`contracts`](https://github.com/vela-bank/contracts) y ya no se mantienen copias en `docs`. Los
+eventos v0 siguen documentados en [`docs/contracts/`](../contracts/) hasta su migración.
