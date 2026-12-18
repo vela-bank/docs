@@ -3,7 +3,7 @@
 - **Estado:** Aceptado
 - **Fecha:** 2026-11-09
 - **Decisores:** Geronimo Acevedo
-- **Relacionados:** [AGENTS.md](../../AGENTS.md), [CONTRIBUTING.md](../../CONTRIBUTING.md)
+- **Relacionados:** [AGENTS.md](../../AGENTS.md), [Guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md)
 
 ## Contexto
 
