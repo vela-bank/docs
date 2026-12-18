@@ -269,7 +269,7 @@ En esos casos, el agente no improvisa: describe la situación, las opciones y la
 - Si una decisión cambia un ADR existente, se crea un nuevo ADR que supersede al anterior; no se
   reescribe la historia.
 - Si se agrega un documento nuevo, se enlaza desde `docs/README.md`.
-- Si cambia un contrato, se actualizan `docs/contracts/` y el ADR correspondiente.
+- Si cambia un contrato, se actualiza el repositorio `contracts` y el ADR correspondiente.
 - Si cambia el mapa de repositorios, se actualiza `docs/architecture/repo-map.md`.
 
 ---
@@ -278,7 +278,8 @@ En esos casos, el agente no improvisa: describe la situación, las opciones y la
 
 - La documentación vive en `docs/`.
 - Los ADRs viven en `docs/adr/`.
-- Los contratos viven en `docs/contracts/`.
+- Los contratos viven en el repositorio `contracts`; en `docs/contracts/` queda la documentación
+  de los eventos v0 mientras se migran.
 - El plan de trabajo vivo vive en `docs/action-plan.md`.
 - El roadmap vive en `docs/roadmap.md`.
 - El estado de decisiones abiertas vive en `docs/decisions-pending.md`.
@@ -329,7 +330,8 @@ Un cambio está terminado cuando:
 - `docs/action-plan.md`: plan de trabajo vivo.
 - `docs/roadmap.md`: fases y criterios de salida.
 - `docs/architecture/`: arquitectura, repositorios, límites y flujos.
-- `docs/contracts/`: OpenAPI y eventos.
+- Repositorio `contracts`: OpenAPI y eventos. `docs/contracts/`: documentación de eventos v0
+  mientras se migran.
 - `docs/adr/`: decisiones de arquitectura.
 - `docs/operations/`: plataforma local, CI/CD, seguridad y observabilidad.
 - `docs/governance/`: organización, repositorios y trabajo multi-repo.
