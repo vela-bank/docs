@@ -184,7 +184,7 @@ Pasos:
 1. Crear org.
 2. Transferir repo.
 3. Renombrar a `docs`.
-4. Mover `CONTRIBUTING.md` a `.github` y crear allí un `SECURITY.md` nuevo con el canal de reporte.
+4. La guía de contribución vive en `.github` como [`CONTRIBUTING.md`](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) heredado por la organización; crear allí un `SECURITY.md` nuevo con el canal de reporte.
    La política de diseño sigue en `docs/operations/security.md`.
 5. Actualizar remotos y enlaces.
 6. Crear los demás repos.
@@ -197,7 +197,7 @@ GitHub no permite autoaprobar un PR. Opciones:
 - Configurar rulesets con bypass de administrador.
 - Relajar la aprobación en repos de documentación, manteniendo checks.
 
-Documentar la excepción en `CONTRIBUTING.md`.
+Documentar la excepción en la [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) de `.github`.
 
 ## 13. Checklist
 

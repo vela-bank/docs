@@ -42,7 +42,7 @@ La fuente de verdad está en [`docs/`](docs/README.md). Puntos de entrada:
 
 ## Cómo se trabaja
 
-- Reglas humanas: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- Reglas humanas: [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) (heredada de `.github`).
 - Reglas para agentes de IA: [`AGENTS.md`](AGENTS.md).
 - Decisiones abiertas: [`docs/decisions-pending.md`](docs/decisions-pending.md).
 

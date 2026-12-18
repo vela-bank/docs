@@ -17,8 +17,8 @@ conflicto y pedir una decisión explícita. El humano siempre es el responsable 
    defiende el plan: lo ajusta.
 3. **Ejecución visible.** Durante el trabajo, el agente dice qué está haciendo, qué archivo está
    tocando y qué comando está lanzando.
-4. **Cambios pequeños y revisables.** Un cambio = un propósito. El límite es el de
-   `CONTRIBUTING.md`: **≤ 5 archivos y ≤ 300 líneas por PR**. Si el plan lo supera, se divide en
+4. **Cambios pequeños y revisables.** Un cambio = un propósito. El límite es el de la
+   [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md): **≤ 5 archivos y ≤ 300 líneas por PR**. Si el plan lo supera, se divide en
    slices y el humano revisa uno antes de que el agente empiece el siguiente. El agente no puede
    ampliar ese límite por su cuenta.
 5. **Cierre con resumen.** Al terminar, el agente resume cambios, comandos, decisiones, riesgos y
@@ -40,7 +40,7 @@ El agente trabaja en cinco fases. No puede saltarse la fase de plan.
 
 Antes de proponer nada, el agente debe:
 
-- leer `README.md`, `CONTRIBUTING.md`, este `AGENTS.md`;
+- leer `README.md`, la [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) de la organización y este `AGENTS.md`;
 - leer los documentos relevantes de `docs/` y los ADRs relacionados;
 - revisar el estado del repo (`git status`, rama actual);
 - identificar supuestos, dependencias y decisiones pendientes.
@@ -77,8 +77,8 @@ Reglas del plan:
 - Si el usuario pidió solo un análisis, el agente **no ejecuta**: termina en el plan.
 - Si el usuario pidió ejecutar, el agente puede avanzar después de presentar el plan, pero debe
   detenerse en los puntos de aprobación de la sección 5.
-- Todo plan debe declarar los slices y verificar que ninguno supere el límite de tamaño de
-  `CONTRIBUTING.md` (≤ 5 archivos, ≤ 300 líneas). Si un slice lo supera, el plan está incompleto:
+- Todo plan debe declarar los slices y verificar que ninguno supere el límite de tamaño de la
+  [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) (≤ 5 archivos, ≤ 300 líneas). Si un slice lo supera, el plan está incompleto:
   se divide antes de ejecutar.
 - Si el usuario quiere revisar, el agente entrega **un slice por vez** y espera aprobación antes de
   empezar el siguiente.
@@ -249,11 +249,11 @@ El agente debe detenerse antes de continuar cuando:
 3. El plan original ya no alcanza y hay que ampliar el alcance.
 4. Se necesita un comando destructivo o irreversible.
 5. Faltan permisos, accesos o información.
-6. Hay instrucciones contradictorias entre el usuario, `CONTRIBUTING.md`, este archivo o los ADRs.
+6. Hay instrucciones contradictorias entre el usuario, la [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md), este archivo o los ADRs.
 7. Un test o validación falla dos veces seguidas por la misma causa.
 8. Se detecta un secreto, PII real o una vulnerabilidad.
 9. El agente no puede explicar el impacto del cambio.
-10. El diff supera el límite de tamaño de `CONTRIBUTING.md` (≤ 5 archivos, ≤ 300 líneas) o mezcla
+10. El diff supera el límite de tamaño de la [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) (≤ 5 archivos, ≤ 300 líneas) o mezcla
     más de un propósito.
 
 En esos casos, el agente no improvisa: describe la situación, las opciones y la recomendación.
@@ -283,8 +283,8 @@ En esos casos, el agente no improvisa: describe la situación, las opciones y la
 - El plan de trabajo vivo vive en `docs/action-plan.md`.
 - El roadmap vive en `docs/roadmap.md`.
 - El estado de decisiones abiertas vive en `docs/decisions-pending.md`.
-- Las reglas de contribución humanas viven en `CONTRIBUTING.md`.
-- Este archivo complementa a `CONTRIBUTING.md`; no lo reemplaza.
+- Las reglas de contribución humanas viven en la [guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) del repo `.github` (heredada por la organización).
+- Este archivo complementa a la guía de contribución; no la reemplaza.
 - El repositorio está en **fase de documentación**. No hay código ejecutable todavía.
 - No se deben crear servicios, repositorios ni infraestructura sin actualizar primero el mapa de
   repositorios y el plan de acción.
@@ -324,7 +324,7 @@ Un cambio está terminado cuando:
 
 ## 10. Relación con otros documentos
 
-- `CONTRIBUTING.md`: flujo humano de ramas, commits, PRs, releases y seguridad.
+- [Guía de contribución](https://github.com/vela-bank/.github/blob/main/CONTRIBUTING.md) (`.github`): flujo humano de ramas, commits, PRs, releases y seguridad.
 - `docs/vision.md`: propósito y principios del producto.
 - `docs/scope.md`: alcance del MVP.
 - `docs/action-plan.md`: plan de trabajo vivo.
