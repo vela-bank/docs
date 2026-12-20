@@ -5,10 +5,10 @@ en slices pequeños, con criterios de aceptación y verificación.
 
 ## 1. Objetivo inmediato
 
-Dejar la documentación fundacional en este repositorio antes de renombrarlo y crear la
-organización multi-repositorio.
+WS-0 (documentación y gobierno) está completo. El foco actual es WS-1: terminar la base de la
+organización multi-repositorio y dejar lista la plataforma para el walking skeleton.
 
-**Estado:** en progreso.
+**Estado:** WS-0 hecho; WS-1 en progreso (1.1–1.4 hechos).
 
 ## 2. Workstreams
 
@@ -30,16 +30,16 @@ organización multi-repositorio.
 
 ### WS-1 — Organización y repositorios
 
-| # | Tarea | Entregable | Depende de |
-| --- | --- | --- | --- |
-| 1.1 | Crear organización | Org `vela-bank` | [ADR-0008](adr/0008-repo-governance-and-naming.md) |
-| 1.2 | Crear repo `.github` | Perfil, templates, reusable workflows | 1.1 |
-| 1.3 | Transferir `bank` → `docs` | Repo de documentación | 1.1 |
-| 1.4 | Crear `contracts` | OpenAPI/eventos v0 | 0.6 |
-| 1.5 | Crear `platform` | Compose, Floci, kind, Argo CD | 0.7 |
-| 1.6 | Crear `service-template` | Esqueleto de servicio | 1.2 |
-| 1.7 | Configurar equipos, rulesets y environments | Gobierno | 1.2 |
-| 1.8 | Terraform de la org | Org as code | 1.2 |
+| # | Tarea | Entregable | Depende de | Estado |
+| --- | --- | --- | --- | --- |
+| 1.1 | Crear organización | Org `vela-bank` | [ADR-0008](adr/0008-repo-governance-and-naming.md) | Hecho |
+| 1.2 | Crear repo `.github` | Perfil, templates, reusable workflows | 1.1 | Hecho |
+| 1.3 | Transferir `bank` → `docs` | Repo de documentación | 1.1 | Hecho |
+| 1.4 | Crear `contracts` | OpenAPI/eventos v0 | 0.6 | Hecho |
+| 1.5 | Crear `platform` | Compose, Floci, kind, Argo CD | 0.7 | Pendiente |
+| 1.6 | Crear `service-template` | Esqueleto de servicio | 1.2 | Pendiente |
+| 1.7 | Configurar equipos, rulesets y environments | Gobierno | 1.2 | Pendiente |
+| 1.8 | Terraform de la org | Org as code | 1.2 | Pendiente |
 
 ### WS-2 — Walking skeleton
 
@@ -111,16 +111,18 @@ Ver [decisions-pending.md](decisions-pending.md) para decisiones nuevas.
 
 ## 4. Orden de ejecución recomendado
 
-1. Revisar los ADRs fundacionales (0008–0011).
-2. Crear organización y `.github`.
-3. Transferir este repo a `docs`.
-4. Crear `contracts` y `platform`.
-5. Crear `service-template`.
-6. Generar los dos servicios y desplegarlos en kind.
-7. Crear `gitops` e `infra`.
-8. Crear `web`.
-9. Endurecer seguridad y observabilidad.
-10. Agregar extensiones solo con el MVP estable.
+1. [x] Revisar los ADRs fundacionales (0008–0011).
+2. [x] Crear organización y `.github`.
+3. [x] Transferir este repo a `docs`.
+4. [x] Crear `contracts`.
+5. [ ] Crear `platform`.
+6. [ ] Crear `service-template`.
+7. [ ] Configurar equipos, rulesets y environments (WS-1.7) y Terraform de la org (WS-1.8).
+8. [ ] Generar los dos servicios y desplegarlos en kind (walking skeleton).
+9. [ ] Crear `gitops` e `infra`.
+10. [ ] Crear `web`.
+11. [ ] Endurecer seguridad y observabilidad.
+12. [ ] Agregar extensiones solo con el MVP estable.
 
 ## 5. Riesgos
 
