@@ -62,7 +62,10 @@ Flujo resumido:
 - [x] Contratos v0.
 - [x] ADRs iniciales.
 - [x] Decisiones fundacionales (ADR-0008 a ADR-0011).
-- [ ] Crear la organización y los repositorios.
+- [x] Organización `vela-bank` creada.
+- [x] Repos base creados (`.github`, `docs`, `contracts`).
+- [ ] Repos pendientes (`platform`, `service-template`, `core-banking-service`, `transfers-service`, `web`, `infra`, `gitops`).
+- [ ] Gobierno pendiente (equipos, rulesets, environments, OIDC, Terraform de la org).
 - [ ] Walking skeleton en kind.
 - [ ] Ledger y transferencias.
 - [ ] Frontend y backoffice.
@@ -70,9 +73,9 @@ Flujo resumido:
 
 ## Próximo paso
 
-Cerrar las decisiones pendientes (nombre de la org, moneda, stack y nube), crear la organización y
-empezar por el **walking skeleton**: dos servicios vacíos conectados, desplegados en kind vía
-Argo CD, con CI, métricas, logs y trazas.
+Completar WS-1: crear `platform` y `service-template`, configurar equipos/rulesets/environments y
+dejar la organización como código (Terraform). Después, arrancar el **walking skeleton** (WS-2):
+dos servicios vacíos conectados, desplegados en kind vía Argo CD, con CI, métricas, logs y trazas.
 
 ## No objetivos
 

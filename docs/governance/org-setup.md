@@ -25,30 +25,32 @@ En un proyecto unipersonal, los equipos pueden ser placeholders, pero deben exis
 
 ## 3. Repositorio `.github`
 
-Contenido:
+Contenido actual (real):
 
 ```text
 .github/
 ├── profile/README.md
+├── AGENTS.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
 ├── CODE_OF_CONDUCT.md
 ├── SUPPORT.md
-├── ISSUE_TEMPLATE/
-│   ├── bug.md
-│   ├── feature.md
-│   └── config.yml
+├── LICENSE
+├── README.md
 ├── PULL_REQUEST_TEMPLATE.md
+├── .markdownlint.json
 └── .github/
+    ├── ISSUE_TEMPLATE/
+    │   ├── bug_report.yml
+    │   ├── feature_request.yml
+    │   └── config.yml
     └── workflows/
-        ├── java-service-ci.yml
-        ├── node-service-ci.yml
-        ├── docker-publish.yml
-        ├── helm-publish.yml
-        ├── security-scan.yml
-        ├── gitops-update.yml
-        └── docs-ci.yml
+        └── documentation.yml
 ```
+
+Pendiente de agregar (según necesidad de WS-1/WS-2): reusable workflows para servicios (`java-service-ci.yml`,
+`node-service-ci.yml`, `docker-publish.yml`, `helm-publish.yml`, `security-scan.yml`, `gitops-update.yml`) y
+`CODEOWNERS`.
 
 GitHub usa automáticamente los archivos de comunidad del repo `.github` de la organización cuando
 un repo no tiene los propios.
@@ -201,15 +203,16 @@ Documentar la excepción en la [guía de contribución](https://github.com/vela-
 
 ## 13. Checklist
 
-- [ ] Org creada.
+- [x] Org creada (`vela-bank`).
 - [ ] 2FA obligatorio.
 - [ ] Equipos creados.
-- [ ] `.github` creado con templates y workflows.
-- [ ] `docs` migrado.
+- [x] `.github` creado con perfil, plantillas y workflow de documentación (faltan reusable workflows de servicios).
+- [x] `docs` migrado.
+- [x] `contracts` creado.
+- [ ] `platform` / `service-template` / servicios / `web` / `infra` / `gitops` creados.
 - [ ] Rulesets aplicados.
 - [ ] Environments creados.
 - [ ] Secret scanning y Dependabot activos.
 - [ ] OIDC configurado.
 - [ ] Projects y labels creados.
 - [ ] Terraform de org aplicado.
-- [ ] Repos iniciales creados.
